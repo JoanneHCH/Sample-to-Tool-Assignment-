@@ -1,4 +1,4 @@
-# Coding Exercise – Tool Assignment
+# Coding Exercise – Sample to Tool Assignment
 
 ## Overview
 
