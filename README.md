@@ -1,4 +1,4 @@
-# Laser Thermal Coding Exercise – Tool Assignment
+# Coding Exercise – Tool Assignment
 
 ## Overview
 
